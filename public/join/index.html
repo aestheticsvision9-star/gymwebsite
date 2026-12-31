@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Membership Agreement | VisionAesthetics Unisex Gym</title>
+  <meta name="description" content="Join VisionAesthetics Unisex Gym: fill in the membership form and we will confirm your admission.">
+  <meta name="theme-color" content="#050505">
+  <link rel="icon" href="/site/assets/logo.jpeg">
+  <link rel="preload" href="/site/assets/fonts/bebas-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site/styles.css">
+</head>
+<body>
+  <header class="header scrolled">
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <img src="/site/assets/logo.jpeg" alt="VisionAesthetics logo" class="brand-logo" width="48" height="48">
+        <span class="brand-text">
+          <span class="brand-name">VISION<span class="accent">AESTHETICS</span></span>
+          <span class="brand-sub">Unisex Gym · ESTD 2022</span>
+        </span>
+      </a>
+      <a href="/" class="btn btn-outline">← Back</a>
+    </div>
+  </header>
+
+  <main class="join-page">
+    <div class="container narrow-md">
+      <div class="join-head">
+        <span class="tag">Join Now</span>
+        <h1 class="display section-title">Vision Aesthetics Unisex GYM — Membership Agreement</h1>
+        <p class="muted mt">A Unisex Fitness Center | Sotai, Near JIST, Jorhat, PIN-785010 | Building confidence, Building Fitness.</p>
+        <p class="muted mt-sm">Please fill out all required details carefully. Fields marked <span class="req">*</span> are required.</p>
+      </div>
+
+      <form id="join-form" class="join-form" novalidate>
+        <!-- Section 1 -->
+        <fieldset class="join-sec">
+          <legend class="display">1 · Package &amp; Fees</legend>
+          <ul class="fee-info">
+            <li>Admission fees: <strong>Rs. 1500/-</strong> (including 1st month)</li>
+            <li>Monthly fees: <strong>Rs. 500/-</strong></li>
+            <li>Add-ons: Cardio Session <strong>Rs. 200/-</strong> per month, Personal Training <strong>Rs. 2000/-</strong> (as per your requirement)</li>
+            <li>Fees are to be cleared before the <strong>10th</strong> of every month</li>
+          </ul>
+          <div class="field">
+            <span class="lbl">Package / Plan Selection <span class="req">*</span></span>
+            <div class="choices stack plans" role="radiogroup" aria-label="Package">
+              <label class="choice"><input type="radio" name="package" value="admission_first_month" data-amount="1500" data-months="1" required><span class="plan"><b class="plan-name">Admission + 1st Month</b><span class="plan-price">₹1,500 (₹1,000 admission + ₹500 first month)</span></span></label>
+              <label class="choice"><input type="radio" name="package" value="months_3" data-amount="2200" data-months="3"><span class="plan"><b class="plan-name">3 Months Plan</b><span class="plan-price">₹2,200 (₹1,000 admission + ₹1,200 package fee)</span></span></label>
+              <label class="choice"><input type="radio" name="package" value="months_6" data-amount="3500" data-months="6"><span class="plan"><b class="plan-name">6 Months Plan</b><em class="plan-tag">1 Month Free</em><span class="plan-price">₹3,500 (₹1,000 admission + ₹2,500 package fee)</span></span></label>
+              <label class="choice"><input type="radio" name="package" value="months_12" data-amount="6000" data-months="12"><span class="plan"><b class="plan-name">12 Months Plan</b><em class="plan-tag">2 Months Free</em><span class="plan-price">₹6,000 (₹1,000 admission + ₹5,000 package fee)</span></span></label>
+            </div>
+          </div>
+          <div class="field">
+            <span class="lbl">Add-ons (optional)</span>
+            <div class="choices stack" role="group" aria-label="Add-ons">
+              <label class="choice"><input type="checkbox" name="addon_cardio"><span>Cardio Session (Rs. 200/- per month)</span></label>
+              <label class="choice"><input type="checkbox" name="addon_pt"><span>Personal Training add-on (Rs. 2000/- as per requirement)</span></label>
+            </div>
+          </div>
+          <div class="pay-box pay-first" id="payment">
+            <b class="display">⚠ Pay first, then fill this form</b>
+            <p class="pay-lead">Before you continue filling the rest of the form, pay your fees by UPI to <strong>pinkuhazarika906@cnrb</strong> and fill the Transaction ID (UTR). Forms without a payment cannot be accepted.</p>
+            <h3 class="pay-step">Step 1 · Pay by UPI before submitting</h3>
+            <p class="pay-amount">Amount to pay: <strong id="pay-amount">choose your package above</strong></p>
+            <p class="pay-upi">UPI ID: <strong id="upi-id">pinkuhazarika906@cnrb</strong>
+              <button type="button" class="btn btn-outline" id="copy-upi">Copy</button>
+              <a class="btn btn-outline" id="upi-link" href="upi://pay?pa=pinkuhazarika906@cnrb&amp;pn=Vision%20Aesthetics&amp;cu=INR">Open UPI app</a></p>
+            <p class="muted small">Pay the exact amount, then copy the Transaction ID (also called UTR / UPI Ref No.) from your payment app and paste it below.</p>
+            <h3 class="pay-step">Step 2 · Transaction ID / UTR of your payment <span class="req">*</span></h3>
+            <div class="field"><label class="sr-only" for="payment_ref">Transaction ID / UTR</label><input id="payment_ref" name="payment_ref" type="text" minlength="6" maxlength="80" autocomplete="off" required placeholder="e.g. 412345678901"></div>
+            <p class="pay-help">Any query? Call or WhatsApp us at <a href="tel:+919613334906">+91 96133 34906</a> · <a href="https://wa.me/919613334906" target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
+          </div>
+        </fieldset>
+
+        <!-- Section 2 -->
+        <fieldset class="join-sec">
+          <legend class="display">2 · Member Details</legend>
+          <div class="field"><label for="name">Name <span class="req">*</span></label><input id="name" name="name" type="text" maxlength="100" autocomplete="name" required></div>
+          <div class="field"><label for="father_name">Father's Name <span class="req">*</span></label><input id="father_name" name="father_name" type="text" maxlength="100" required></div>
+          <div class="field"><label for="address">Address <span class="req">*</span></label><textarea id="address" name="address" rows="3" maxlength="250" autocomplete="street-address" required></textarea></div>
+          <div class="field">
+            <span class="lbl">Gender <span class="req">*</span></span>
+            <div class="choices" role="radiogroup" aria-label="Gender">
+              <label class="choice"><input type="radio" name="gender" value="male" required><span>Male</span></label>
+              <label class="choice"><input type="radio" name="gender" value="female"><span>Female</span></label>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="dob">Date of Birth <span class="req">*</span></label><input id="dob" name="dob" type="date" autocomplete="bday" required></div>
+            <div class="field"><label for="blood_group">Blood Group</label>
+              <select id="blood_group" name="blood_group">
+                <option value="">Select</option>
+                <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+                <option>AB+</option><option>AB-</option><option>O+</option><option>O-</option><option>Not sure</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="height_cm">Height (cm) <span class="req">*</span></label><input id="height_cm" name="height_cm" type="number" inputmode="decimal" min="50" max="260" step="any" required></div>
+            <div class="field"><label for="weight_kg">Weight (kg) <span class="req">*</span></label><input id="weight_kg" name="weight_kg" type="number" inputmode="decimal" min="20" max="400" step="any" required></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="admission_date">Admission Date <span class="req">*</span></label><input id="admission_date" name="admission_date" type="date" required></div>
+            <div class="field"><label for="phone">Contact No. <span class="req">*</span></label><input id="phone" name="phone" type="tel" inputmode="tel" maxlength="20" autocomplete="tel" required></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="emergency_phone">Emergency Contact No. <span class="req">*</span></label><input id="emergency_phone" name="emergency_phone" type="tel" inputmode="tel" maxlength="20" required></div>
+            <div class="field"><label for="emergency_contact">Emergency Contact Name &amp; Relation <span class="req">*</span></label><input id="emergency_contact" name="emergency_contact" type="text" maxlength="120" required></div>
+          </div>
+        </fieldset>
+
+        <!-- Section 3 -->
+        <fieldset class="join-sec">
+          <legend class="display">3 · Health Declaration</legend>
+          <div class="field">
+            <span class="lbl">Do you have any health issues (e.g. heart problem, high BP, diabetes, thyroid, back pain, injury, etc.)? <span class="req">*</span></span>
+            <div class="choices" role="radiogroup" aria-label="Health issues">
+              <label class="choice"><input type="radio" name="health_issues" value="yes" required><span>Yes</span></label>
+              <label class="choice"><input type="radio" name="health_issues" value="no"><span>No</span></label>
+            </div>
+          </div>
+          <div class="field"><label for="health_details">If yes, please mention (optional)</label><textarea id="health_details" name="health_details" rows="3" maxlength="300"></textarea></div>
+          <div class="field">
+            <span class="lbl">Do you have any Personal Training requirement? <span class="req">*</span></span>
+            <div class="choices" role="radiogroup" aria-label="Personal training">
+              <label class="choice"><input type="radio" name="pt_required" value="yes" required><span>Yes</span></label>
+              <label class="choice"><input type="radio" name="pt_required" value="no"><span>No</span></label>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Section 4 -->
+        <fieldset class="join-sec">
+          <legend class="display">4 · Rules, Regulations &amp; Agreement</legend>
+          <div class="rules-box" tabindex="0" aria-label="Rules and regulations">
+            <ol>
+              <li>Only paid members can use the GYM.</li>
+              <li>A member who causes loss or damage of the equipment due to act of negligence shall bear the cost of repairing or replacing the equipment.</li>
+              <li>Operating hours: Mon–Sat, 6:00 AM to 10:30 AM and 5:30 PM to 9:30 PM.</li>
+              <li>Observe proper hygiene by showering regularly, wearing clean clothing, and using deodorant.</li>
+              <li>Wipe all equipment after use; bring your own towel (not provided).</li>
+              <li>Except for capped water bottles, eating or drinking is prohibited.</li>
+              <li>Slow down, clear, and reset cardio respiratory machines; keep cardio workouts under 30 minutes max; treadmills are on a strict reservation schedule.</li>
+              <li>Follow instructor guidelines for all equipment.</li>
+              <li>Free weights: use collars at all times; do not lean weight plates against equipment/machines; return/rack plates and dumbbells to proper storage after use; never drop dumbbells or plates on the floor.</li>
+              <li>The fitness center will not take any risk of injury or illness due to an exercise program.</li>
+            </ol>
+          </div>
+          <label class="agree"><input id="agreed" name="agreed" type="checkbox" required><span>I have read, understand and hereby agree to the rules and regulations of this membership form and I agree to pay the fees clearly. <span class="req">*</span></span></label>
+          <div class="field"><label for="signature">Digital Signature (Full Name as Signature) <span class="req">*</span></label><input id="signature" name="signature" type="text" maxlength="100" autocomplete="off" required></div>
+        </fieldset>
+
+        <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="join-submit">Sign Up</button>
+        <p id="form-msg" class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+
+      <div id="join-done" class="join-done" hidden>
+        <h2 class="display section-title">Thank You!</h2>
+        <p class="muted mt">Your membership form has been received. The gym team will review it and confirm your admission. You can also call or WhatsApp us on <a class="link" href="tel:+919613334906">+91 96133 34906</a>.</p>
+        <a href="/" class="btn btn-primary mt">Back to the website</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><div class="footer-bottom"><span>© <span id="year"></span> VisionAesthetics Unisex Gym · ESTD 2022</span></div></div></footer>
+  <script src="/site/join.js"></script>
+</body>
+</html>

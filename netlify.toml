@@ -1,0 +1,45 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # these two are plain settings (timezone / database name) whose default values also appear in the code
+  SECRETS_SCAN_OMIT_KEYS = "APP_TIMEZONE,MONGODB_DB"
+
+[functions]
+  node_bundler = "esbuild"
+  # native/WASM dependencies stay as real packages; the WASM binary must be shipped next to sql.js
+  external_node_modules = ["sql.js", "mongodb"]
+  included_files = ["node_modules/sql.js/dist/sql-wasm.wasm"]
+
+# every page
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Cross-Origin-Opener-Policy = "same-origin"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    Cache-Control = "no-cache"
+
+# public website at "/": also allows the Google map and Instagram post embeds (keep in sync with PUBLIC_CSP in server/app.js)
+[[headers]]
+  for = "/"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com https://www.instagram.com; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# membership form page: same public policy (it posts to /api/join on this site)
+[[headers]]
+  for = "/join/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# admin app: strict, nothing external
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
+    Referrer-Policy = "no-referrer"
